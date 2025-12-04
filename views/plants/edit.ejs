@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Plant</title>
+</head>
+<body>
+    <h1>Edit <%= plant.name %></h1>
+    <form action="/plants/<%= plant._id %>?_method=PUT" method="POST">
+        <label for="name">Name: </label>
+        <input name="name" id="name" type="text" value="<%= plant.name %>">
+        
+        <label for="doesGrowInBahrain" >Does Grow In Bahrain?</label>
+        <input <% if(plant.doesGrowInBahrain){ %> checked <% } %> name="doesGrowInBahrain" id="doesGrowInBahrain" type="checkbox">
+
+        <button type="submit">Update plant</button>
+    </form> 
+</body>
+</html>

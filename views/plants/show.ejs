@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Plant Details</h1>
+    <p><%= foundPlant.name %></p>
+
+    <% if (foundPlant.doesGrowInBahrain) { %>
+        <p>Plant does grow in Bahrain!</p>
+    <% } else { %>
+        <p>Plant doesn't grow in Bahrain </p>
+    <% } %>
+
+     <a href="/plants/<%= foundPlant._id %>/edit">Edit Plant</a>
+    <form action="/plants/<%= foundPlant._id %>?_method=DELETE" method="post">
+        <button type="submit">Delete Plant</button>
+    </form>
+</body>
+</html>

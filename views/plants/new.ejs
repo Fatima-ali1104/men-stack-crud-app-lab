@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add new Plant</title>
+</head>
+<body>
+    <h1>Add new Plant</h1>
+     <form action="/plants" method="post">
+
+        <label for="name">Name:</label>
+        <input required name="name" id="name" type="text">
+        
+        <label for="doesGrowInBahrain">Does it Grow In Bahrain</label>
+        <input name="doesGrowInBahrain" id="doesGrowInBahrain" type="checkbox">
+
+         <label for="growingSeason">Growing Season</label>
+         <input required name="season" id="season" type="text">
+
+        <button type="submit">Add Plant</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Fruits</title>
+</head>
+<body>
+    <h1>All plants</h1>
+
+    <% allPlants.forEach((onePlant)=>{ %>
+
+        <p><a href="/plants/<%= onePlant._id %>"><%= onePlant.name %></a></p>
+        
+    <% }) %>
+</body>
+</html>
